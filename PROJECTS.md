@@ -1,6 +1,6 @@
 # Open Source, Built in East Africa 🌍
 
-Real tools, made by developers in our community. Use them, improve them, and add yours.
+Real projects, made by people in our community. Use them, improve them, and add yours.
 
 **You are welcome here, even if this is your first time on GitHub.**
 
@@ -80,6 +80,17 @@ You don't need to write code. If something confused you, it will confuse other p
 
 Never sent a pull request? Practise with [First Contributions](https://github.com/firstcontributions/first-contributions), a guide made for beginners.
 
+## Every skill helps
+
+- 🎨 **Designers:** make a logo, or improve how a page looks.
+- ✍️ **Writers:** make a guide clearer, or fix mistakes.
+- 🌍 **Translators:** translate a guide into Kinyarwanda, Swahili or French.
+- 🧪 **Testers and students:** try a project and say what is confusing.
+- 🧭 **Tech leaders (CTOs, founders, managers):** use a project in your company, sponsor it, or give your team time to contribute.
+- 📣 **Community builders:** share a project, or present it at an event.
+
+Not sure how to start? Open an issue on the project and say how you would like to help.
+
 ## Add your project
 
 Before you add it, check that:
@@ -89,7 +100,7 @@ Before you add it, check that:
 - [ ] its README explains what it does and how to use it
 - [ ] someone will answer questions
 
-**The easy way:** [open an issue here](https://github.com/Open-Source-Kigali/about-open_source_kigali/issues/new/choose), choose **Project Proposal**, paste your link, and say in one sentence what your project does. We will add it for you.
+**The easy way:** [open an issue here](https://github.com/Open-Source-Kigali/built-in-east-africa/issues/new/choose), choose **Project Proposal**, paste your link, and say in one sentence what your project does. We will add it for you.
 
 **With a pull request:**
 
