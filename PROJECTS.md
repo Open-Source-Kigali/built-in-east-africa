@@ -2,86 +2,125 @@
 
 Real tools, made by developers in our community. Use them, improve them, and add yours.
 
-**On this page:** [Projects](#projects) · [Start contributing](#start-contributing) · [Add your project](#add-your-project) · [For maintainers](#for-maintainers)
+**You are welcome here, even if this is your first time on GitHub.**
+
+- 👀 I want to see the projects: [go to Projects](#projects)
+- 🙌 I want to help: [go to Your first contribution](#your-first-contribution)
+- ➕ I built something: [go to Add your project](#add-your-project)
+
+## New here? Four words to know
+
+| Word | What it means |
+| --- | --- |
+| **Open source** | The code is public. Anyone can read it, use it and help improve it. |
+| **Repository (repo)** | The online folder that holds a project's code. |
+| **Issue** | A message to the project: "this is broken", "I have a question" or "I have an idea". |
+| **Pull request (PR)** | A change you suggest. The project's owner checks it, then accepts it or asks for changes. |
 
 ## Projects
 
-| Project | Category | What it does | Tech | License |
-| --- | --- | --- | --- | --- |
-| [drop-relay](#drop-relay) | Cloud & DevOps | Self-hosted mail server for your apps | Go | Apache-2.0 |
-| [LogMachine](#logmachine) | Cloud & DevOps | Real-time logs for teams | Python, JavaScript, Go, Rust, PHP | MIT (see below) |
-| [rabbit-hole](#rabbit-hole) | Open Tools | File transfer from the command line | Rust | MIT |
-
-### drop-relay
-
-Send email from your apps through a server you run yourself. It accepts mail over HTTP or SMTP, signs it with DKIM, and can forward incoming mail to a webhook.
-
-- **Useful if:** you want to run your own email sending instead of paying an external service
-- **Code:** https://github.com/dropin-labs/drop-relay
-- **Open tasks:** https://github.com/dropin-labs/drop-relay/issues
-- **Contribution guide:** see `CONTRIBUTING.md` in the repository
-- **Maintainer:** [@Iradukunda-Fils](https://github.com/Iradukunda-Fils), DropIn
-
-### LogMachine
-
-Collect logs from several services and follow them live with your team. Use the hosted version or host it yourself.
-
-- **Useful if:** your logs are spread over several servers or languages
-- **Code:** https://github.com/logmachine (one repository per language)
-- **Website:** https://logmachine.org
-- **License:** MIT for the Python, JavaScript, PHP and Rust SDKs. Check the repository for the others.
-- **Maintainer:** [Buffer Punk](https://bufferpunk.com)
+| | Project | In simple words | Difficulty |
+| --- | --- | --- | --- |
+| 🐇 | [rabbit-hole](#rabbit-hole) | Send files and folders to someone | 🟢 Easy to try |
+| <img src="https://github.com/logmachine.png?size=80" width="40" alt="LogMachine logo"> | [LogMachine](#logmachine) | See what your app is doing, live | 🟢 Easy if you know a little code |
+| <img src="https://github.com/dropin-labs.png?size=80" width="40" alt="DropIn logo"> | [drop-relay](#drop-relay) | Send emails from your own server | 🔴 Advanced |
 
 ### rabbit-hole
 
-Send files and folders exactly as they are, without zipping them first. Nothing is stored in between, and each block is checked on arrival.
+**What is it?** A tool to send files and folders from one computer to another. No zip file and no account needed.
 
-- **Useful if:** you need to send large files or whole folders to someone
-- **Code:** https://github.com/DavidMANZI-093/rabbit-hole
-- **Open tasks:** https://github.com/DavidMANZI-093/rabbit-hole/issues
-- **Maintainer:** [@DavidMANZI-093](https://github.com/DavidMANZI-093)
+**Example:** you want to send a folder of 500 photos to a friend. You type one command, you get a link, and your friend uses it to download the folder.
 
-## Start contributing
+- **You need:** a computer with Linux, macOS or Windows, and a terminal
+- **Try it:** [follow the install guide](https://github.com/DavidMANZI-093/rabbit-hole#1-install)
+- **Ask or report a problem:** [issues](https://github.com/DavidMANZI-093/rabbit-hole/issues)
+- **Made by:** [David MANZI](https://github.com/DavidMANZI-093)
+- **Built with:** Rust · **License:** MIT
 
-You do not need to be an expert. Unclear instructions are a real problem, and reporting them is a real contribution.
+### LogMachine
 
-1. Pick one project and install it by following its README.
-2. Note anything that fails or confuses you.
-3. Check the open issues. If nobody has reported it, open a new one.
-4. Want to fix it? Comment on the issue first, so two people do not do the same work.
-5. Open a small pull request that solves one problem.
+<img src="https://github.com/logmachine.png?size=160" width="80" alt="LogMachine logo">
+
+**What is it?** Apps write small messages while they run, called logs. LogMachine puts them in one place, so your team can read them live.
+
+**Example:** your website stops working at night. Instead of searching on every server, you open one page and see the error.
+
+- **You need:** a small app in Python, JavaScript, Go, Rust or PHP
+- **Try it:** [start with the Python version](https://github.com/logmachine/python#installation), or [choose another language](https://github.com/logmachine)
+- **Ask or report a problem:** [issues for the Python version](https://github.com/logmachine/python/issues)
+- **Made by:** [Buffer Punk](https://bufferpunk.com) · [Website](https://logmachine.org)
+- **License:** MIT for the Python, JavaScript, Go, Rust and PHP versions
+
+### drop-relay
+
+<img src="https://github.com/dropin-labs.png?size=160" width="80" alt="DropIn logo">
+
+**What is it?** A mail server for your apps. It sends the emails your app needs, from a server you control.
+
+**Example:** a user forgets their password. Your app asks drop-relay to send the "reset your password" email, so you don't need a paid email service.
+
+- **You need:** Docker, a server and your own domain name
+- **Try it:** [follow the quickstart](https://github.com/dropin-labs/drop-relay#quickstart)
+- **Ask or report a problem:** [issues](https://github.com/dropin-labs/drop-relay/issues)
+- **Made by:** [DropIn](https://www.dropin.rw), maintained by [@Iradukunda-Fils](https://github.com/Iradukunda-Fils)
+- **Built with:** Go · **License:** Apache-2.0
+
+## Your first contribution
+
+You don't need to write code. If something confused you, it will confuse other people too, and telling the project is a real help.
+
+1. **Create a free account** on [GitHub](https://github.com/signup).
+2. **Choose one project** above. Not sure? Start with rabbit-hole.
+3. **Try it.** Follow its guide and write down where you got stuck.
+4. **Tell the project.** Open its issues page, click **New issue**, and explain:
+   - what you did
+   - what you expected
+   - what happened instead
+5. **Want to fix it yourself?** Say so in the issue, wait for an answer, then send a pull request.
+
+Never sent a pull request? Practise with [First Contributions](https://github.com/firstcontributions/first-contributions), a guide made for beginners.
 
 ## Add your project
 
-Your project can be listed if:
+Before you add it, check that:
 
-- the repository is public
-- it has an open source license, such as MIT or Apache-2.0
-- its README explains what it does and how to run it
-- a maintainer can answer issues and pull requests
+- [ ] anyone can open the repository
+- [ ] it has an open source license, such as MIT ([help me choose](https://choosealicense.com))
+- [ ] its README explains what it does and how to use it
+- [ ] someone will answer questions
 
-**With a pull request:** add one row to the table and one section below it, using this format:
+**The easy way:** [open an issue here](https://github.com/Open-Source-Kigali/about-open_source_kigali/issues/new/choose), choose **Project Proposal**, paste your link, and say in one sentence what your project does. We will add it for you.
+
+**With a pull request:**
+
+1. Click the pencil ✏️ at the top of this file.
+2. Add one row to the [Projects](#projects) table.
+3. Copy the text below, put it after the last project, and fill it in.
+4. Click **Commit changes**, then **Propose changes**, then **Create pull request**.
 
 ```markdown
 ### project-name
 
-What it does, in one or two sentences.
+**What is it?** One or two simple sentences.
 
-- **Useful if:** who needs it, and when
-- **Code:** link to the repository
-- **Open tasks:** link to the issues
-- **Maintainer:** @github-username
+**Example:** a real situation where it helps.
+
+- **You need:** what to have before starting
+- **Try it:** link to the install guide
+- **Ask or report a problem:** link to the issues
+- **Made by:** your name and GitHub link
+- **Built with:** main language · **License:** MIT
 ```
 
-**New to GitHub?** [Open an issue](https://github.com/Open-Source-Kigali/about-open_source_kigali/issues/new/choose) with your link and one sentence about the project. We will add it for you.
+Have a logo? Add its link and we will show it.
 
-## For maintainers
+## For project owners
 
-To make your project easy to join:
+New people come back when someone answers them.
 
-- keep at least three small tasks open, labelled `good first issue`
-- say in each task what to change, where, and how to check the result
-- try to give a first reply within 48 hours, even a short one
-- thank contributors by name
+- Keep at least 3 small tasks open, with the label `good first issue`.
+- For each task, say what to change, where, and how to check that it works.
+- Try to answer within 48 hours, even with a short message.
+- Say thank you, by name.
 
-A project whose repository is archived or no longer public will be removed from this list.
+If a repository is closed or no longer public, we remove it from this list.
