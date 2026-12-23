@@ -1,6 +1,6 @@
-# Open Source Projects
+# Open Source, Built in East Africa 🌍
 
-Open source tools built by developers in the Open Source Kigali community. Use them, report problems, and help improve them.
+Real tools, made by developers in our community. Use them, improve them, and add yours.
 
 **On this page:** [Projects](#projects) · [Start contributing](#start-contributing) · [Add your project](#add-your-project) · [For maintainers](#for-maintainers)
 
